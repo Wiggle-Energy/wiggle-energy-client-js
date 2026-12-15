@@ -1,0 +1,51 @@
+{
+  "name": "wiggle-energy-client",
+  "version": "0.1.0",
+  "description": "Client for Wiggle's public API: the OAuth device flow, tokens, home data, rates, devices and readings.",
+  "license": "Apache-2.0",
+  "private": true,
+  "homepage": "https://wiggle.energy",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Wiggle-Energy/wiggle-energy-client-js.git"
+  },
+  "bugs": "https://github.com/Wiggle-Energy/wiggle-energy-client-js/issues",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "keywords": [
+    "wiggle",
+    "energy",
+    "home-assistant",
+    "oauth",
+    "device-flow"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "biome check .",
+    "format": "biome format --write .",
+    "test": "node --test --experimental-strip-types test/*.test.ts",
+    "prepare": "npm run build"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.0.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  }
+}
