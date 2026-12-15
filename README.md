@@ -24,8 +24,10 @@ Wiggle's public API is also new, and it opens in steps. Until it is fully open,
 Install the library from this repository:
 
 ```sh
-npm install github:Wiggle-Energy/wiggle-energy-client-js
+npm install --allow-git=root github:Wiggle-Energy/wiggle-energy-client-js
 ```
+
+npm 12 refuses packages from Git without `--allow-git=root`.
 
 ## Connect a home
 
